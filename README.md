@@ -1,23 +1,49 @@
-# Mahmudul Karim Eshat
+<img src="assets/banner.svg" width="100%" alt="Mahmudul Karim Eshat. Civil Engineering student at MIST, Dhaka. Safety and Security Officer at Crowne Plaza Dhaka Airport. C, C++, Python, ROS2 and Arduino.">
 
-I'm a Civil Engineering student at the Military Institute of Science and Technology (MIST) in Dhaka, and a Safety & Security Officer at Crowne Plaza Dhaka Airport.
+I study civil engineering, write code, and work in hotel safety and security. Select a card to open the project.
 
-Before that, I ran operations for AI data projects at GenMorphics AI Solution, coordinating a team of nearly 1,000 people.
+<p align="center">
+<a href="https://github.com/oogamirei74/event-photo-finder"><img src="assets/event-photo-finder.svg" width="410" alt="event-photo-finder: add a selfie and it finds your photos in an event Google Drive folder"></a>
+<a href="https://github.com/oogamirei74/whatsapp-agent"><img src="assets/whatsapp-agent.svg" width="410" alt="whatsapp-agent: a WhatsApp assistant with a dashboard, scheduled messages and AI replies"></a>
+<a href="https://github.com/oogamirei74/markitdown-ui"><img src="assets/markitdown-ui.svg" width="410" alt="markitdown-ui: a web page that turns documents into Markdown"></a>
+<a href="https://github.com/oogamirei74/CodeForces"><img src="assets/codeforces.svg" width="410" alt="CodeForces: my solutions to Codeforces problems in C and C++"></a>
+</p>
 
-**Tools:** C, C++, Python, ROS2, Arduino
+<details>
+<summary><b>How event-photo-finder works</b></summary>
+<br>
 
-## Projects
+```mermaid
+flowchart LR
+    A[Drive folder link] --> C[Find faces in each photo]
+    B[Your selfie] --> D[Compare faces]
+    C --> D
+    D --> E[Email you the links]
+```
 
-- [event-photo-finder](https://github.com/oogamirei74/event-photo-finder): finds your photos in an event's Google Drive folder using face matching, then emails you the links
-- [whatsapp-agent](https://github.com/oogamirei74/whatsapp-agent): a WhatsApp automation agent with a web dashboard, scheduled messages and AI replies
-- [markitdown-ui](https://github.com/oogamirei74/markitdown-ui): a web interface for Microsoft's MarkItDown. I suggested the idea, and [Shahariar Asfaq Ovi](https://github.com/shahariarovi789-ux) built it.
+Your selfie is processed in memory and never saved.
 
-## Practice
+</details>
 
-- [CodeForces](https://github.com/oogamirei74/CodeForces): my Codeforces solutions in C and C++
+<details>
+<summary><b>Practice repositories</b></summary>
+<br>
+
 - [CPP](https://github.com/oogamirei74/CPP): C++ practice problems, organised by topic
 - [Python](https://github.com/oogamirei74/Python): Python fundamentals and practice exercises
 
-## Contact
+</details>
 
-[LinkedIn](https://www.linkedin.com/in/eshat74/)
+<details>
+<summary><b>Work and study</b></summary>
+<br>
+
+- **Safety & Security Officer**, Crowne Plaza Dhaka Airport (IHG)
+- **Operations for AI data projects**, GenMorphics AI Solution, coordinating a team of nearly 1,000 people
+- **Civil Engineering**, Military Institute of Science and Technology (MIST)
+
+</details>
+
+<br>
+
+**Say hello on [LinkedIn](https://www.linkedin.com/in/eshat74/).** markitdown-ui was built by [Shahariar Asfaq Ovi](https://github.com/shahariarovi789-ux) from my idea.
